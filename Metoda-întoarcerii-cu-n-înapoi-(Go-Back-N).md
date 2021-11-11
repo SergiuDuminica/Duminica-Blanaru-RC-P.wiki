@@ -1,3 +1,5 @@
 Go Back N este o instanță specifică a protocolului ARQ (Automatic Repeat Protocol), în care procesul de trimitere continuă să trimită un număr de pachete specificat de dimensiunea unei ferestre chiar și fără a primi o confirmare (ACK) de la receptor. Este un caz special al protocolului general cu fereastră glisantă, cu dimensiunea ferestrei de transmisie de N și dimensiunea ferestrei de recepție de 1. Poate transmite N pachete către receptor inainte de a primi confirmarea.
 
 Dacă un pachet este pierdut în tranzit sau sosește, dar nu sosește în forma sa corectă, toate pachetele următoare sunt șterse până când pachetul lipsă este retransmis, ceea ce implică o întârziere minimă de timp dus-întors și un timeout. În consecință, acest algoritm nu este eficient pe conexiunile care suferă pierderi frecvente de pachete.
+
+![](https://slidetodoc.com/presentation_image/2fb033e08aca4f1784fc5d285e30883d/image-26.jpg)
