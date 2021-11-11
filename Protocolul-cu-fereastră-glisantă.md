@@ -7,5 +7,3 @@ Pentru a realiza siguranța, emițătorul transmite un pachet și apoi așteapt�
 Pentru început, emițătorul asignează câte un număr de secvență pentru fiecare pachet ce dorește a fi trimis. Acesta poate transmite pachetele din fereastră fără să recepționeze o confirmare (ACK, în engleză: acknowledgement), dar pornește câte un cronometru (Timer) care va semnaliza depășirea unui interval de timp prestabilit pentru fiecare dintre pachete. Receptorul trebuie să confirme fiecare pachet primit, indicând numărul de secvență al ultimului pachet recepționat corect, urmând ca emițătorul să deplaseze fereastra (să o gliseze) la fiecare mesaj de confirmare.
 
 Un protocol cu fereastră glisantă întotdeauna știe care pachete au fost confirmate și păstrează un timer separat pentru fiecare pachet neconfirmat. Daca un pachet este pierdut, timerul expiră și emițătorul retransmite acel pachet.
-
-![](https://raw.githubusercontent.com/cosmin-pandeleanu/photos/main/ImgGit1.png)
